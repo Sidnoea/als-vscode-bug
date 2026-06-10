@@ -1,0 +1,1 @@
+Demonstration of a bug that causes Angular Language Service 21.2.4 to no longer find the TypeScript version specified by the VS Code setting js/ts.tsdk.path when it is a relative path in the workspace.
